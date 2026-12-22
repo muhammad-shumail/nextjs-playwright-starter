@@ -22,3 +22,7 @@ k6 run load/bookings.js
 ```
 
 This is a demo app. Bookings are validated but not stored.
+
+## More
+
+Starter kits and templates: [stackwright.gumroad.com](https://stackwright.gumroad.com/)
