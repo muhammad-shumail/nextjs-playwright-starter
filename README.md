@@ -4,7 +4,7 @@ A small booking form with the test setup I would add to a React or Next.js app.
 
 - Playwright end-to-end tests on desktop and mobile viewports, with a page object
 - API validation test and a network-failure test
-- GitHub Actions workflow that type-checks and runs the tests on every push and pull request
+- GitHub Actions workflow that type-checks and runs the tests on pull requests and pushes to main
 - k6 load test with pass/fail thresholds
 
 ## Run it
